@@ -4,22 +4,22 @@ An English study wiki for Daniel Riofrío Almeida's Artificial Intelligence clas
 
 ## Table of contents
 
-1. [Course overview and study route](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/00-course-overview)
-2. [AI foundations and history](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/01-ai-foundations)
-3. [Intelligent agents](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/02-intelligent-agents)
-4. [Problem formulation and search](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/03-search)
-5. [Adversarial search and games](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/04-games)
-6. [Constraint satisfaction problems](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/05-csp)
-7. [Logic, inference, and Prolog](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/06-logic-and-prolog)
-8. [Optimization, gradient descent, and simulated annealing](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/07-optimization)
-9. [Genetic algorithms](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/08-genetic-algorithms)
-10. [Particle swarm optimization](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/09-pso)
-11. [Ant colony optimization](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/10-aco)
-12. [Artificial bee colony](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/11-abc)
-13. [Algorithm comparison guide](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/12-comparisons)
-14. [Formula sheet and glossary](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/13-formulas-and-glossary)
-15. [Practice questions and answers](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/14-practice)
-16. [Course code walkthrough and corrections](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/15-code-walkthrough)
+1. [Course overview and study route](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/00%E2%80%90course%E2%80%90overview)
+2. [AI foundations and history](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/01%E2%80%90ai%E2%80%90foundations)
+3. [Intelligent agents](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/02%E2%80%90intelligent%E2%80%90agents)
+4. [Problem formulation and search](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/03%E2%80%90search)
+5. [Adversarial search and games](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/04%E2%80%90games)
+6. [Constraint satisfaction problems](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/05%E2%80%90csp)
+7. [Logic, inference, and Prolog](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/06%E2%80%90logic%E2%80%90and%E2%80%90prolog)
+8. [Optimization, gradient descent, and simulated annealing](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/07%E2%80%90optimization)
+9. [Genetic algorithms](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/08%E2%80%90genetic%E2%80%90algorithms)
+10. [Particle swarm optimization](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/09%E2%80%90pso)
+11. [Ant colony optimization](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/10%E2%80%90aco)
+12. [Artificial bee colony](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/11%E2%80%90abc)
+13. [Algorithm comparison guide](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/12%E2%80%90comparisons)
+14. [Formula sheet and glossary](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/13%E2%80%90formulas%E2%80%90and%E2%80%90glossary)
+15. [Practice questions and answers](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/14%E2%80%90practice)
+16. [Course code walkthrough and corrections](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/15%E2%80%90code%E2%80%90walkthrough)
 
 ## Sources and scope
 
@@ -51,4 +51,4 @@ CONTRIBUTING.md
 wiki/                         # linked study chapters
 ```
 
-No software installation is needed to read the wiki. GitHub renders the Markdown tables, code blocks, and LaTeX formulas. Upload the **contents of this folder**, so this README appears at the repository root.
+No software installation is needed to read the wiki. GitHub renders the Markdown tables, code blocks, and LaTeX formulas. Use the table of contents above to open a chapter.
