@@ -6,9 +6,9 @@
 
 ## Contents
 
-- [Coverage](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/00-course-overview#coverage)
-- [Study route](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/00-course-overview#study-route)
-- [Assignments and assessment context](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/00-course-overview#assignments-and-assessment-context)
+- [Coverage](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/00%E2%80%90course%E2%80%90overview#coverage)
+- [Study route](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/00%E2%80%90course%E2%80%90overview#study-route)
+- [Assignments and assessment context](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/00%E2%80%90course%E2%80%90overview#assignments-and-assessment-context)
 
 ## Coverage
 
@@ -44,6 +44,6 @@ The instructor introduces AI through foundations, agents, search, logic, uncerta
 
 The instructor deck lists homework weights of 12%, 16%, and 12%; two midterms at 20% each; and a final project at 20%. The dates printed in that deck are September 11, October 2, November 6, October 8, December 3, and December 7–17, respectively. They are source records and explicitly subject to change; check the course platform for current deadlines.
 
-The Prolog deck includes Lab 01: a family knowledge base, relationship rules, tests, and a short analysis. See the [Prolog chapter](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/06-logic-and-prolog#lab-01-checklist). Its “due today” text has no independently established calendar date here.
+The Prolog deck includes Lab 01: a family knowledge base, relationship rules, tests, and a short analysis. See the [Prolog chapter](https://github.com/pamelabarbosacostales1965-ctrl/WIKI-clase-IA/wiki/06%E2%80%90logic%E2%80%90and%E2%80%90prolog#lab-01-checklist). Its “due today” text has no independently established calendar date here.
 
 The instructor introduction contains profile and contact information. That information is inventoried but not reproduced as exam content. The archive's HTML index lists 12 resources; the HTML file itself is the thirteenth file.
